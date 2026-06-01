@@ -49,7 +49,7 @@ jobs:
       # GitHub native secret scanning (repo ayarlarından da aktif edilmeli)
       # Aşağıdaki action ek kural seti + PR annotation sağlar
       - name: Gitleaks — Secret & Credential Scan
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}  # Pro lisans varsa
